@@ -100,12 +100,6 @@ It took me a while to figure this one out actually. How do you explain the idea 
   * Highlight animal that wants it.
   * Show a single pointing finger above the animal, indicating to tap that.
 
-
-
-
-
-
-
 Until the next game,
 
 Pandaqi
