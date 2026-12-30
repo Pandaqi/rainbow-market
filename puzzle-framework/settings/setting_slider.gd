@@ -14,9 +14,12 @@ var fb : Label
 func create_nodes(container:Control) -> void:
 	var subcont := HBoxContainer.new()
 	subcont.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	subcont.tooltip_text = tooltip
 	container.add_child(subcont)
 	
-	subcont.add_child(create_header_node())
+	fb = Label.new()
+	fb.custom_minimum_size.x = 48.0
+	subcont.add_child(fb)
 	
 	slider = HSlider.new()
 	subcont.add_child(slider)
@@ -25,8 +28,7 @@ func create_nodes(container:Control) -> void:
 	slider.step = step_size
 	slider.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	
-	fb = Label.new()
-	subcont.add_child(fb)
+	subcont.add_child(create_header_node())
 	
 	slider.value_changed.connect(_on_value_changed)
 	write(value)

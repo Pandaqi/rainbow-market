@@ -1,8 +1,9 @@
 extends Camera2D
 class_name PuzzleCamera
 
-var target : Rect2
-var smooth_speed := 5.0
+@export var target : Rect2
+@export var smooth_speed := 5.0
+@export var edge_margin := Vector2(32.0, 32.0)
 
 func set_target(new_target:Rect2) -> void:
 	var update_instantly := !target
@@ -12,7 +13,7 @@ func set_target(new_target:Rect2) -> void:
 func _physics_process(dt: float) -> void:
 	if not target: return
 	
-	var vp := get_viewport_rect().size
+	var vp := get_viewport_rect().size - Vector2.ONE*2*edge_margin
 	var desired_zoom := vp / target.size
 	var uniform_zoom := Vector2.ONE * minf(desired_zoom.x, desired_zoom.y)
 	set_zoom(zoom.lerp(uniform_zoom, smooth_speed*dt))
