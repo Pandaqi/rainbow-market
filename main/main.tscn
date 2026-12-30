@@ -1,16 +1,16 @@
 [gd_scene format=3 uid="uid://b14eo1iq47tu3"]
 
 [ext_resource type="Script" uid="uid://bnvtxlhy2o3dx" path="res://main/main.gd" id="1_53q0u"]
-[ext_resource type="Script" uid="uid://haho73xq30yv" path="res://puzzle-framework/tools/camera.gd" id="2_grrlh"]
+[ext_resource type="Script" uid="uid://haho73xq30yv" path="res://puzzle-framework/parts/camera.gd" id="2_grrlh"]
 [ext_resource type="PackedScene" uid="uid://cypj372ep67te" path="res://map/colors/visual_color.tscn" id="2_pjrb6"]
 [ext_resource type="PackedScene" uid="uid://bwdpa3wifrm3v" path="res://map/clients/visual_client.tscn" id="3_3wy1v"]
 [ext_resource type="Script" uid="uid://oubjhs02bydx" path="res://ui/color-list/color_list.gd" id="5_3wy1v"]
 [ext_resource type="Script" uid="uid://brtb0fn7fyjum" path="res://map/puzzle_visualizer.gd" id="5_kfbq2"]
 [ext_resource type="PackedScene" uid="uid://bqutjhog68134" path="res://map/background/background.tscn" id="6_grrlh"]
 [ext_resource type="Script" uid="uid://8co33e5vpoui" path="res://ui/tutorial/tutorial.gd" id="7_0i4oc"]
-[ext_resource type="PackedScene" uid="uid://q1jom8bphw8d" path="res://puzzle-framework/gameover/game_over_dialog.tscn" id="8_67ri8"]
-[ext_resource type="Texture2D" uid="uid://cx8wtc3nkfsc2" path="res://puzzle-framework/tutorial/click-tap-indicator.png" id="8_bsumw"]
-[ext_resource type="PackedScene" uid="uid://2xygcypttdo7" path="res://puzzle-framework/game/game_menu.tscn" id="11_fwcvl"]
+[ext_resource type="PackedScene" uid="uid://q1jom8bphw8d" path="res://puzzle-framework/screens/game_over/game_over_dialog.tscn" id="8_67ri8"]
+[ext_resource type="Texture2D" uid="uid://cx8wtc3nkfsc2" path="res://puzzle-framework/parts/tutorial/click-tap-indicator.png" id="8_bsumw"]
+[ext_resource type="PackedScene" uid="uid://2xygcypttdo7" path="res://puzzle-framework/screens/game_menu/game_menu.tscn" id="11_fwcvl"]
 
 [node name="Main" type="Node2D" unique_id=29911158 node_paths=PackedStringArray("vis", "gameover", "game_menu")]
 script = ExtResource("1_53q0u")

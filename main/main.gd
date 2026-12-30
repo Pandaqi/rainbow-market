@@ -1,7 +1,7 @@
 extends Node2D
 
 @export var vis : PuzzleVisualizer
-@export var gameover : GameOverDialog
+@export var gameover : PuzzleGameOverDialog
 @export var game_menu : PuzzleGameMenu
 
 func _ready() -> void:

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bqutjhog68134"]
 
 [ext_resource type="Script" uid="uid://vlso22u00am3" path="res://map/background/background.gd" id="1_8r7ws"]
-[ext_resource type="Material" uid="uid://ba0au0k2poeau" path="res://puzzle-framework/menu/menu_shader_material_blobs.tres" id="2_n5q5j"]
+[ext_resource type="Material" uid="uid://ba0au0k2poeau" path="res://puzzle-framework/screens/menu/menu_shader_material_blobs.tres" id="2_n5q5j"]
 [ext_resource type="Texture2D" uid="uid://cu83qu18th1sa" path="res://icon.svg" id="3_1nkgi"]
 [ext_resource type="Script" uid="uid://b3t0gg43wqooy" path="res://map/background/terrain.gd" id="4_087kh"]
 [ext_resource type="PackedScene" uid="uid://dhf13gix5hqyx" path="res://map/background/terrain_sprite.tscn" id="5_oxmt2"]

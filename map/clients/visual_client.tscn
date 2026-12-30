@@ -6,9 +6,9 @@
 [ext_resource type="Texture2D" uid="uid://dxfdx6b5fq0pv" path="res://map/clients/animals/pig.png" id="2_u1o30"]
 [ext_resource type="Script" uid="uid://oubjhs02bydx" path="res://ui/color-list/color_list.gd" id="4_8it7i"]
 [ext_resource type="Texture2D" uid="uid://b1vye2rccuyoc" path="res://map/clients/order-bubble.png" id="4_sxguy"]
-[ext_resource type="AudioStream" uid="uid://d3v8u25xskc3a" path="res://puzzle-framework/game/sfx/error.ogg" id="7_8it7i"]
-[ext_resource type="AudioStream" uid="uid://c22atrntt5mds" path="res://puzzle-framework/game/sfx/positive_1.ogg" id="8_7knqc"]
-[ext_resource type="AudioStream" uid="uid://cch0wwwcrfh4u" path="res://puzzle-framework/game/sfx/lock-unlock.ogg" id="9_xlx80"]
+[ext_resource type="AudioStream" uid="uid://d3v8u25xskc3a" path="res://puzzle-framework/audio/sfx/error.ogg" id="7_8it7i"]
+[ext_resource type="AudioStream" uid="uid://c22atrntt5mds" path="res://puzzle-framework/audio/sfx/positive_1.ogg" id="8_7knqc"]
+[ext_resource type="AudioStream" uid="uid://cch0wwwcrfh4u" path="res://puzzle-framework/audio/sfx/lock-unlock.ogg" id="9_xlx80"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sxguy"]
 size = Vector2(128, 128)
