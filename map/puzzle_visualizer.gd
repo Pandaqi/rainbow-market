@@ -26,7 +26,7 @@ func _ready() -> void:
 	get_viewport().size_changed.connect(_on_size_changed)
 	_on_size_changed()
 	camera.set_target(Rect2(Vector2.ZERO, viewport_size))
-	narrate_colors = PuzzleFramework.get_setting_value("narrate_colors")
+	narrate_colors = PuzzleSettings.get_value("narrate_colors")
 
 func _on_size_changed() -> void:
 	var vp := get_viewport_rect().size
@@ -145,7 +145,7 @@ func switch_to_next_color(remove_old := true) -> void:
 	background.set_color(new_first)
 	new_first.play_popup_tween()
 	
-	var show_tutorial : bool = num_moves_made < 2 and PuzzleFramework.get_puzzle_difficulty_level() == PuzzleDifficulty.Difficulty.EASIEST
+	var show_tutorial : bool = num_moves_made < 2 and PuzzleSettings.get_difficulty_level() == PuzzleDifficulty.Difficulty.EASIEST
 	if show_tutorial:
 		tutorial.highlight_move(self)
 	

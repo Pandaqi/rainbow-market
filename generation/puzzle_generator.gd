@@ -24,7 +24,7 @@ var solution : Array[int]
 
 func generate() -> void:
 	var max_tries := 500
-	PuzzleFramework.apply_difficulty_settings(self)
+	PuzzleSettings.apply_difficulty_properties(self)
 	var counter := 0
 	while true:
 		print("Generator | Attempt " + str(counter))

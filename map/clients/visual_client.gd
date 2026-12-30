@@ -34,7 +34,7 @@ func play_disappear_tween() -> Tween:
 	return tw
 
 func on_order_mismatch() -> void:
-	PuzzleFramework.play_audio_nice(audio_error)
+	PuzzleAudio.play_audio_nice(audio_error)
 	play_wiggle_tween()
 
 func play_wiggle_tween() -> void:
@@ -71,7 +71,7 @@ func has_color_in_order(c:VisualColor) -> bool:
 	return get_matching_color(c) != null
 
 func remove_color_from_order(c:VisualColor) -> void:
-	PuzzleFramework.play_audio_nice(audio_positive)
+	PuzzleAudio.play_audio_nice(audio_positive)
 	var sprite_removed := order.remove_color_matching(c)
 	await sprite_removed.play_popup_tween()
 	sprite_removed.queue_free()
@@ -82,7 +82,7 @@ func is_done() -> bool:
 
 func on_removed(color_list:ColorList) -> void:
 	for elem in reward.get_elements():
-		PuzzleFramework.play_audio_nice(audio_unlock)
+		PuzzleAudio.play_audio_nice(audio_unlock)
 		await elem.play_unlock_tween()
 		color_list.add_color_raw(elem.data)
 	

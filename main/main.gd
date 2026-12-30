@@ -16,5 +16,3 @@ func _ready() -> void:
 func _on_puzzle_done(player_won:bool) -> void:
 	print("GAME OVER | YOU'VE WON!" if player_won else "GAME OVER | YOU'VE LOST!")
 	vis.on_game_over()
-	game_menu.on_game_over()
-	gameover.activate(player_won)
